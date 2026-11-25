@@ -40,7 +40,7 @@ src/Seguridad.php    Sesiones, contraseñas con hash, CSRF, límite de intentos,
 src/Auditoria.php    Bitácora de auditoría
 src/Almacen.php      Guardar y leer datos con bloqueo de archivo
 src/Vistas.php       Pantallas y estilos (generados por PHP)
-src/Nube.php         Conexión opcional con Power Automate por HTTPS (ver CONEXION_POWER_AUTOMATE.md)
+src/Nube.php         Conexión opcional con Power Automate por HTTP
 src/Pruebas.php      Casos CP-01 a CP-29
 tests/pruebas.php    Corre los casos desde la terminal
 tests/pantallas.py   Pruebas con navegador: 360 px, flujo, seguridad y capturas
@@ -65,4 +65,4 @@ Con la conexión a Power Automate, los registros quedan guardados en el Excel.
 ## Relación con Power Automate
 
 La solución recomendada al Tec sigue siendo Power Automate + Excel en la cuenta institucional (sección 9 del libro).
-Este prototipo aplica las mismas reglas y se puede conectar con los flujos: ver `CONEXION_POWER_AUTOMATE.md`.
+Este prototipo aplica las mismas reglas y se puede conectar con los flujos
