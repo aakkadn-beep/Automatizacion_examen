@@ -56,7 +56,10 @@ Dockerfile, compose.yaml, deploy/Caddyfile   Publicación en la nube con HTTPS
    (al construir corre los casos de prueba: si uno falla, no se publica).
 3. En **Environment** agrega `EDUNEX_PROXIES` = `*` para que la bitácora guarde la IP real y la sesión
    se marque como segura (Render atiende HTTPS con su propio certificado).
-4. Se uso `EDUNEX_PA_REGISTRO` y `EDUNEX_PA_CONSULTA` para conectar con Power Automate.
+   Se usa `*` porque Render no da una IP fija de su balanceador: la petición siempre llega a través
+   de él y no se conoce su dirección de antemano. En un servidor propio con `compose.yaml` sí se
+   conoce (la de Caddy), por eso ahí se restringe a `172.28.0.10`.
+4. Se usó `EDUNEX_PA_REGISTRO` y `EDUNEX_PA_CONSULTA` para conectar con Power Automate.
 
 Limitaciones del plan gratuito: la instancia se «duerme» sin visitas (tarda en despertar) y no tiene
 disco permanente: los datos guardados en `datos/` se pierden al reiniciar o volver a desplegar.
